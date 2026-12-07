@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AURA DENTAL — Aesthetic & Implant Clinic Dubai</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Sürüşdükcə dolan yuxarı xətt -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Naviqasiya -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-dot"></span>
+        <span class="brand-text">AURA<strong>DENTAL</strong></span>
+      </a>
+
+      <nav class="nav-links" id="nav-links">
+        <a href="#scanner-stage">3D Scan</a>
+        <a href="#treatments">Treatments</a>
+        <a href="#specialists">Specialists</a>
+        <a href="#results">Results</a>
+        <a href="#booking">Book Visit</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#booking" class="btn btn-primary btn-sm">Book Visit</a>
+        <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Bölməsi -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="eyebrow">Jumeirah 1 &amp; Business Bay, Dubai</span>
+          <h1>Precision Dentistry &amp; Natural Smile Aesthetics.</h1>
+          <p class="hero-sub">
+            Digital smile design, Swiss implants, and painless preventive care under one calm,
+            modern roof — with instant WhatsApp scheduling in under a minute.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#booking" class="btn btn-primary">Schedule Consultation</a>
+            <a href="#scanner-stage" class="btn btn-ghost">See 3D Scan Motion</a>
+          </div>
+
+          <div class="hero-metrics">
+            <div>
+              <strong>4.9 ★</strong>
+              <span>1,400+ Patient Reviews</span>
+            </div>
+            <div>
+              <strong>3D Scan</strong>
+              <span>Digital Bite &amp; Smile Preview</span>
+            </div>
+            <div>
+              <strong>Same-Day</strong>
+              <span>Emergency &amp; Whitening Slots</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="clinic-card">
+            <img
+              src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1000&q=80"
+              alt="Modern dental clinic interior in Dubai"
+            />
+            <div class="floating-badge">
+              <span class="status-dot"></span>
+              <div>
+                <strong>Open Today until 21:00</strong>
+                <small>Direct WhatsApp &amp; Clinic Desk</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sürüşdükcə Hərəkət Edən və İçəriyə Daxil Olan 3D Smile Scanner Səhnəsi -->
+    <section id="scanner-stage" class="scan-stage-section">
+      <div class="container">
+        <div class="scan-header">
+          <div>
+            <span class="eyebrow">Interactive Scroll Motion</span>
+            <h2>Scroll to Enter the Digital Smile Suite</h2>
+          </div>
+          <span class="scan-readout" id="scan-readout">SCAN DEPTH: 0% · STANDBY</span>
+        </div>
+
+        <div class="scan-viewport" id="scan-viewport">
+          <div class="scan-grid-bg" aria-hidden="true"></div>
+
+          <!-- Sürüşdükcə yaxınlaşan və içinə girən optik linza / kamera modul -->
+          <div class="scan-lens" id="scan-lens">
+            <div class="lens-ring outer-ring"></div>
+            <div class="lens-ring inner-ring"></div>
+
+            <div class="lens-core">
+              <svg viewBox="0 0 80 80" class="smile-svg" fill="none">
+                <path
+                  d="M22 44C27 54 53 54 58 44"
+                  stroke="currentColor"
+                  stroke-width="3.2"
+                  stroke-linecap="round"
+                />
+                <path
+                  d="M28 24C21 24 17 29 17 35C17 43 22 48 24.5 57C25.6 61 28.5 61.5 30.2 57.5L33.5 49.5C34.7 46.8 45.3 46.8 46.5 49.5L49.8 57.5C51.5 61.5 54.4 61 55.5 57C58 48 63 43 63 35C63 29 59 24 52 24C47.5 24 44.5 26.2 40 26.2C35.5 26.2 32.5 24 28 24Z"
+                  stroke="currentColor"
+                  stroke-width="2.2"
+                  stroke-linejoin="round"
+                  opacity="0.75"
+                />
+                <line
+                  id="scan-beam"
+                  x1="14"
+                  y1="26"
+                  x2="66"
+                  y2="26"
+                  stroke="#5eead4"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                />
+              </svg>
+              <span class="lens-label" id="lens-label">ALIGNING OPTICS</span>
+            </div>
+          </div>
+
+          <!-- Linzanın içinə girdikcə aydınlaşan klinik panel -->
+          <div class="scan-inner-panel" id="scan-inner-panel">
+            <div class="inner-badge">AURA 3D SMILE MAPPING</div>
+            <h3>See Your Future Smile Before Treatment Begins</h3>
+            <p>
+              High-precision digital impressions capture enamel shade, gum symmetry, and bite
+              alignment — without messy trays or guesswork.
+            </p>
+            <div class="scan-chips">
+              <span>Zero-Goop 3D Scan</span>
+              <span>Shade &amp; Symmetry Preview</span>
+              <span>Veneers · Implants · Aligners</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Xidmətlər -->
+    <section id="treatments" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Clinical &amp; Aesthetic Care</span>
+          <h2>Tailored Treatments for Lasting Confidence</h2>
+          <p>Select a category to filter our core procedures and see how each visit is planned.</p>
+        </div>
+
+        <div class="filter-tabs reveal" data-delay="80" role="tablist">
+          <button type="button" class="tab-btn active" data-filter="all">All Treatments</button>
+          <button type="button" class="tab-btn" data-filter="aesthetic">Smile Aesthetics</button>
+          <button type="button" class="tab-btn" data-filter="restorative">Implants &amp; Care</button>
+          <button type="button" class="tab-btn" data-filter="orthodontics">Aligners</button>
+        </div>
+
+        <div class="cards-grid" id="treatments-grid">
+          <article class="card reveal" data-category="aesthetic" data-delay="0">
+            <span class="tag">Aesthetic</span>
+            <h3>Ultra-Thin Veneers</h3>
+            <p>Custom-shaded porcelain and composite veneers designed to match your facial proportions naturally.</p>
+            <div class="card-meta">
+              <span>2–3 Visits</span>
+              <a href="#booking" data-service="Ultra-Thin Veneers">Book →</a>
+            </div>
+          </article>
+
+          <article class="card reveal" data-category="aesthetic" data-delay="70">
+            <span class="tag">Aesthetic</span>
+            <h3>Enamel Whitening</h3>
+            <p>Enamel-safe chairside brightening with desensitizing care for noticeable results in one session.</p>
+            <div class="card-meta">
+              <span>60 Mins</span>
+              <a href="#booking" data-service="Enamel Whitening">Book →</a>
+            </div>
+          </article>
+
+          <article class="card reveal" data-category="restorative" data-delay="140">
+            <span class="tag">Restorative</span>
+            <h3>Guided Dental Implants</h3>
+            <p>3D-planned titanium and zirconia implants placed with minimal discomfort and predictable healing.</p>
+            <div class="card-meta">
+              <span>3D Guided</span>
+              <a href="#booking" data-service="Guided Dental Implants">Book →</a>
+            </div>
+          </article>
+
+          <article class="card reveal" data-category="orthodontics" data-delay="70">
+            <span class="tag">Orthodontics</span>
+            <h3>Clear Aligner Therapy</h3>
+            <p>Discreet removable aligners mapped digitally so you can preview tooth movement before starting.</p>
+            <div class="card-meta">
+              <span>Digital Plan</span>
+              <a href="#booking" data-service="Clear Aligner Therapy">Book →</a>
+            </div>
+          </article>
+
+          <article class="card reveal" data-category="restorative" data-delay="140">
+            <span class="tag">Preventive</span>
+            <h3>Airflow Hygiene &amp; Checkup</h3>
+            <p>Gentle biofilm removal, digital X-ray diagnostics, and gum health maintenance for long-term comfort.</p>
+            <div class="card-meta">
+              <span>45 Mins</span>
+              <a href="#booking" data-service="Airflow Hygiene & Checkup">Book →</a>
+            </div>
+          </article>
+
+          <article class="card reveal" data-category="aesthetic" data-delay="210">
+            <span class="tag">Aesthetic</span>
+            <h3>Digital Smile Mockup</h3>
+            <p>Try on a temporary digital or physical smile preview before committing to any cosmetic work.</p>
+            <div class="card-meta">
+              <span>Consultation</span>
+              <a href="#booking" data-service="Digital Smile Mockup">Book →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Həkimlər -->
+    <section id="specialists" class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Medical Team</span>
+          <h2>Led by Experienced Specialists</h2>
+          <p>Calm, transparent explanations before every step so you always feel in control.</p>
+        </div>
+
+        <div class="team-grid">
+          <div class="doctor-card reveal" data-delay="0">
+            <img
+              src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=700&q=80"
+              alt="Dr. Layla Mansoor"
+            />
+            <div class="doctor-info">
+              <h3>Dr. Layla Mansoor</h3>
+              <span>Lead Cosmetic &amp; Restorative Dentist</span>
+              <p>11+ years crafting natural veneers, smile makeovers, and minimally invasive restorations.</p>
+            </div>
+          </div>
+
+          <div class="doctor-card reveal" data-delay="90">
+            <img
+              src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=700&q=80"
+              alt="Dr. Tariq Al-Harbi"
+            />
+            <div class="doctor-info">
+              <h3>Dr. Tariq Al-Harbi</h3>
+              <span>Oral Implantology &amp; Surgery</span>
+              <p>Focused on 3D computer-guided implant placement, bone preservation, and gentle recovery.</p>
+            </div>
+          </div>
+
+          <div class="doctor-card reveal" data-delay="180">
+            <img
+              src="https://images.unsplash.com/photo-1594824476967-48c8b964ac31?auto=format&fit=crop&w=700&q=80"
+              alt="Dr. Nadia Haddad"
+            />
+            <div class="doctor-info">
+              <h3>Dr. Nadia Haddad</h3>
+              <span>Orthodontics &amp; Clear Aligners</span>
+              <p>Specializes in bite alignment and clear aligner plans for adults and teenagers.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Nəticələr və Rəylər -->
+    <section id="results" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Patient Trust</span>
+          <h2>Real Care, Clear Expectations</h2>
+        </div>
+
+        <div class="testimonials-grid">
+          <blockquote class="quote-card reveal" data-delay="0">
+            <p>“I used to dread dental visits. They showed me the scan clearly, kept everything gentle, and booked my follow-up on WhatsApp in seconds.”</p>
+            <footer>— Karim S., Business Bay</footer>
+          </blockquote>
+
+          <blockquote class="quote-card reveal" data-delay="90">
+            <p>“Natural results without looking overdone. The clinic is spotless, quiet, and right on schedule every single time.”</p>
+            <footer>— Mariam A., Jumeirah</footer>
+          </blockquote>
+
+          <blockquote class="quote-card reveal" data-delay="180">
+            <p>“Transparent treatment plan from day one. My implant crown feels completely natural and comfortable.”</p>
+            <footer>— Daniel R., Dubai Marina</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Randevu Forması və Filiallar -->
+    <section id="booking" class="section section-alt">
+      <div class="container booking-grid">
+        <div class="booking-info reveal">
+          <span class="eyebrow">Fast Scheduling</span>
+          <h2>Request Your Appointment</h2>
+          <p>
+            Leave your details and preferred treatment. You can submit directly or open a
+            pre-filled WhatsApp message to our front desk immediately.
+          </p>
+
+          <div id="locations" class="locations-box">
+            <h3>Dubai Branches</h3>
+            <p><strong>Jumeirah 1:</strong> Jumeirah Beach Road, Villa 42 (Sat–Thu, 09:00–21:00)</p>
+            <p><strong>Business Bay:</strong> Bayswater Tower, Podium Level (Sun–Fri, 10:00–21:00)</p>
+            <p><strong>Phone / WhatsApp:</strong> +971 4 000 0000</p>
+          </div>
+        </div>
+
+        <form id="booking-form" class="booking-form reveal" data-delay="110">
+          <div class="form-row">
+            <label>
+              Full Name *
+              <input type="text" id="patient-name" name="name" placeholder="e.g. Omar Al-Mansoori" required />
+            </label>
+            <label>
+              Phone / WhatsApp *
+              <input type="tel" id="patient-phone" name="phone" placeholder="+971 50 000 0000" required />
+            </label>
+          </div>
+
+          <div class="form-row">
+            <label>
+              Treatment
+              <select id="patient-service" name="service">
+                <option value="General Checkup & Consultation">General Checkup &amp; Consultation</option>
+                <option value="Ultra-Thin Veneers">Ultra-Thin Veneers</option>
+                <option value="Enamel Whitening">Enamel Whitening</option>
+                <option value="Guided Dental Implants">Guided Dental Implants</option>
+                <option value="Clear Aligner Therapy">Clear Aligner Therapy</option>
+                <option value="Airflow Hygiene & Checkup">Airflow Hygiene &amp; Checkup</option>
+                <option value="Digital Smile Mockup">Digital Smile Mockup</option>
+              </select>
+            </label>
+
+            <label>
+              Preferred Branch
+              <select id="patient-branch" name="branch">
+                <option value="Jumeirah 1">Jumeirah 1</option>
+                <option value="Business Bay">Business Bay</option>
+              </select>
+            </label>
+          </div>
+
+          <label>
+            Notes (Optional)
+            <textarea id="patient-notes" name="notes" rows="3" placeholder="Preferred day/time or any questions..."></textarea>
+          </label>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Confirm Request</button>
+            <button type="button" id="whatsapp-send" class="btn btn-outline">Send via WhatsApp</button>
+          </div>
+
+          <p id="form-feedback" class="form-feedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> AURA DENTAL DUBAI. All rights reserved.</span>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
